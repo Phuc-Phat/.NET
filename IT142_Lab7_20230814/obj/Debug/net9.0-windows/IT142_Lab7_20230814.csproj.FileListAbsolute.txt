@@ -1,0 +1,14 @@
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\bin\Debug\net9.0-windows\IT142_Lab7_20230814.exe
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\bin\Debug\net9.0-windows\IT142_Lab7_20230814.deps.json
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\bin\Debug\net9.0-windows\IT142_Lab7_20230814.runtimeconfig.json
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\bin\Debug\net9.0-windows\IT142_Lab7_20230814.dll
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\bin\Debug\net9.0-windows\IT142_Lab7_20230814.pdb
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\obj\Debug\net9.0-windows\IT142_Lab7_20230814.GeneratedMSBuildEditorConfig.editorconfig
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\obj\Debug\net9.0-windows\IT142_Lab7_20230814.AssemblyInfoInputs.cache
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\obj\Debug\net9.0-windows\IT142_Lab7_20230814.AssemblyInfo.cs
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\obj\Debug\net9.0-windows\IT142_Lab7_20230814.csproj.CoreCompileInputs.cache
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\obj\Debug\net9.0-windows\IT142_Lab7_20230814.dll
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\obj\Debug\net9.0-windows\refint\IT142_Lab7_20230814.dll
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\obj\Debug\net9.0-windows\IT142_Lab7_20230814.pdb
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\obj\Debug\net9.0-windows\IT142_Lab7_20230814.genruntimeconfig.cache
+D:\lab.net\IT142_Lab7_DinhPhucPhat_20230814\IT142_Lab7_20230814\obj\Debug\net9.0-windows\ref\IT142_Lab7_20230814.dll
